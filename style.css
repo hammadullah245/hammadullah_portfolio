@@ -360,10 +360,10 @@ span {
       font-size: 5rem;
     }
 
-    .home .home-img img {
+    /* .home .home-img img {
       width: 70vh;
       margin-top: 4rem;
-    }
+    } */
   }
 }
 
@@ -387,10 +387,10 @@ span {
 }
 
 @keyframes words {
-  0%,
+  /* 0%,
   20% {
     content: "Software Engineer";
-  }
+  } */
 
   21%,
   40% {
