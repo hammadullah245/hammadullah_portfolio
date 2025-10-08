@@ -53,10 +53,6 @@ images.forEach((image) => {
 /* Navigate to Projects Page */
 const navigateButton = document.getElementById("navigateButton");
 
-navigateButton.addEventListener("click", function () {
-  window.location.href = "projects.html";
-});
-
 /*  */
 const scrollBtn = document.querySelectorAll(".sbtn");
 const sectionScrolled = document.getElementById("contact");

@@ -360,22 +360,24 @@ span {
       font-size: 5rem;
     }
 
-    /* .home .home-img img {
-      width: 70vh;
+    .home .home-img img {
+      width: 40vh;
+      height: 50vh;
       margin-top: 4rem;
-    } */
+    }
   }
 }
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 480px) {
   .home-img img {
-    width: 450px !important;
+    width: 100px;
+    height: 100px;
   }
 }
 
-@media screen and (max-width: 500px) {
-  .home-img img {
-    width: 300px !important;
+@media screen and(max-width: 300px) {
+  body {
+    position: fixed;
   }
 }
 
@@ -387,10 +389,10 @@ span {
 }
 
 @keyframes words {
-  /* 0%,
+  0%,
   20% {
     content: "Software Engineer";
-  } */
+  }
 
   21%,
   40% {
@@ -913,16 +915,16 @@ span {
 }
 
 .contact-left {
-  flex-basis: 35%;
+  flex-basis: 30%;
   text-emphasis: none;
 }
 
 .contact-right {
-  flex-basis: 60%;
+  flex-basis: 50%;
 }
 
 .contact-left .sub-title {
-  font-size: 5rem;
+  font-size: 4rem;
 }
 
 .contact-left p {
@@ -932,8 +934,8 @@ span {
 
 .contact-left p i {
   color: var(--main-color);
-  margin-right: 15px;
-  font-size: 25px;
+  margin-right: 10px;
+  font-size: 20px;
 }
 
 .contact-right form {
